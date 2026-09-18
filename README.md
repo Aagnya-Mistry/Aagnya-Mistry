@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aagnya.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://aagnya.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-aagnyamistry.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://aagnyamistry.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aagnya-mistry)
 [![Email](https://img.shields.io/badge/Email-aagnya.mistry@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aagnya.mistry@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Aagnya--Mistry-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aagnya-Mistry)
