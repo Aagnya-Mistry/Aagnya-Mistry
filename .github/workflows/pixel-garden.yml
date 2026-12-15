@@ -1,0 +1,34 @@
+name: pixel garden
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # every 6 hours, so the fan and lily keep up through the day
+  workflow_dispatch:          # "Run workflow" button for the first render
+
+permissions:
+  contents: write
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render streak fan + contribution lily
+        env:
+          GITHUB_USER: ${{ github.repository_owner }}
+          # Optional: add a GARDEN_TOKEN secret (classic PAT with read:user) to count private contributions too
+          GH_TOKEN: ${{ secrets.GARDEN_TOKEN || github.token }}
+        run: python scripts/garden.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pixel-garden.svg
+          git diff --cached --quiet || git commit -m "chore: grow the pixel garden"
+          git push
